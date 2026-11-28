@@ -1,10 +1,22 @@
 {
-  "version": "0.1.8",
+  "version": "0.1.9",
   "size": "19 Mo",
   "url": "https://github.com/jhasina/dia-site/releases/latest/download/Dia.apk",
   "notes": {
-    "fr": ["Niveau du réservoir après chaque ravitaillement et km parcourus.", "Export possible vers Google Drive.", "Traductions anglais et malgache complétées."],
-    "en": ["Tank level after each fill-up and distance driven.", "Export now works to Google Drive.", "English and Malagasy translations completed."],
-    "mg": ["Ny solika ao anaty fitoerana aorian'ny famenoana sy ny km nodiavina.", "Azo atao ny manondrana any amin'ny Google Drive.", "Vita ny dikan-teny anglisy sy malagasy."]
+    "fr": [
+      "Carte hors ligne : télécharge ta région ou ton pays, la carte s'affiche même sans réseau.",
+      "Historique plus clair : une carte par note, les changements de configuration mis en évidence.",
+      "Meilleurs contrastes en mode sombre et clair."
+    ],
+    "en": [
+      "Offline map: download your region or country, the map shows even without signal.",
+      "Clearer history: one card per note, configuration changes highlighted.",
+      "Better contrast in dark and light mode."
+    ],
+    "mg": [
+      "Sarintany tsy mila internet: ampidino ny faritrao na ny firenenao, miseho na tsy misy tambajotra aza ny sarintany.",
+      "Tantara mazava kokoa: karatra iray isaky ny fanamarihana, misongadina ny fiovan'ny fikirakirana.",
+      "Loko mifanohitra tsara kokoa amin'ny maizina sy mazava."
+    ]
   }
 }
