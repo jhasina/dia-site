@@ -1,22 +1,19 @@
 {
-  "version": "0.1.9",
+  "version": "0.1.10",
   "size": "19 Mo",
   "url": "https://github.com/jhasina/dia-site/releases/latest/download/Dia.apk",
   "notes": {
     "fr": [
-      "Carte hors ligne : télécharge ta région ou ton pays, la carte s'affiche même sans réseau.",
-      "Historique plus clair : une carte par note, les changements de configuration mis en évidence.",
-      "Meilleurs contrastes en mode sombre et clair."
+      "Carte hors ligne : tu peux arrêter un téléchargement, et le reprendre plus tard.",
+      "L'avancement du téléchargement reste visible quand tu changes d'écran."
     ],
     "en": [
-      "Offline map: download your region or country, the map shows even without signal.",
-      "Clearer history: one card per note, configuration changes highlighted.",
-      "Better contrast in dark and light mode."
+      "Offline map: you can stop a download and resume it later.",
+      "Download progress stays visible when you switch screens."
     ],
     "mg": [
-      "Sarintany tsy mila internet: ampidino ny faritrao na ny firenenao, miseho na tsy misy tambajotra aza ny sarintany.",
-      "Tantara mazava kokoa: karatra iray isaky ny fanamarihana, misongadina ny fiovan'ny fikirakirana.",
-      "Loko mifanohitra tsara kokoa amin'ny maizina sy mazava."
+      "Sarintany tsy mila internet: azonao ajanona ny fampidinana ary tohizana any aoriana.",
+      "Hita foana ny fandrosoan'ny fampidinana na miova efijery aza ianao."
     ]
   }
 }
