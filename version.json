@@ -1,19 +1,16 @@
 {
-  "version": "0.1.10",
+  "version": "0.1.11",
   "size": "19 Mo",
   "url": "https://github.com/jhasina/dia-site/releases/latest/download/Dia.apk",
   "notes": {
     "fr": [
-      "Carte hors ligne : tu peux arrêter un téléchargement, et le reprendre plus tard.",
-      "L'avancement du téléchargement reste visible quand tu changes d'écran."
+      "Carte hors ligne : la progression du téléchargement avance en direct, et le bouton Arrêter réagit tout de suite."
     ],
     "en": [
-      "Offline map: you can stop a download and resume it later.",
-      "Download progress stays visible when you switch screens."
+      "Offline map: download progress updates live, and the Stop button responds right away."
     ],
     "mg": [
-      "Sarintany tsy mila internet: azonao ajanona ny fampidinana ary tohizana any aoriana.",
-      "Hita foana ny fandrosoan'ny fampidinana na miova efijery aza ianao."
+      "Sarintany tsy mila internet: mandroso mivantana ny fampidinana, ary mamaly avy hatrany ny bokotra Ajanony."
     ]
   }
 }
