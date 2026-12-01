@@ -24,23 +24,25 @@
 </div></header>
 <main class="prose">
 <h1>Privacy</h1>
-<p>Updated: 18 November 2026</p>
+<p>Updated: 1 December 2026</p>
 <h2>In short</h2>
 <p><strong>Dia collects no personal data.</strong> No account, no Dia server, no ads, no trackers or usage analytics.</p>
 <h2>Your data</h2>
-<p>Vehicles, maintenance, fuel-ups, logbook, photos and trips are stored only on your phone. They leave it only if you export them yourself (JSON or CSV). Uninstalling the app deletes them.</p>
+<p>Vehicles, maintenance, fuel-ups, logbook, photos and trips are stored only on your phone. They leave it only if you export them yourself (ZIP or CSV file), or if you turn on automatic backup: a copy is then written to the phone folder you chose, nothing is sent online. Uninstalling the app deletes the app's data, not your backups.</p>
 <h2>Internet connections</h2>
 <p>Only when the feature is used:</p>
 <ul>
 <li><strong>Map tiles</strong>: OpenFreeMap.</li>
-<li><strong>Trip planning</strong>: place search (Photon), routing (OSRM), fuel stations (Overpass / OpenStreetMap). Only start, destination and route are sent, with no identifier.</li>
+<li><strong>Trip planning</strong>: place search (Photon), routing (OSRM), fuel stations (Overpass / OpenStreetMap). Only start, destination and route are sent, with no identifier. If you start from “My location”, it is sent to Photon to show the place name.</li>
+<li><strong>Offline map</strong>: to suggest your region and country, your position rounded to about 1 km is sent to Photon; maps are then downloaded from OpenFreeMap and kept on the phone.</li>
+<li><strong>Updates and time</strong>: the app reads a small file on the Dia website (hosted by GitHub) to know whether a new version exists and to check that the phone's clock is right. Nothing is sent; as with any web page, GitHub sees the IP address.</li>
 <li><strong>Support Dia</strong>: the donation link opens in your browser, on the Papi payment site.</li>
 </ul>
 <h2>Android permissions</h2>
 <ul>
-<li><strong>Location</strong>: GPS speedometer and trips, only when you start them; your position is never sent.</li>
+<li><strong>Location</strong>: GPS speedometer, trips and offline map, only when you start them. The position recorded by the speedometer and trips stays on your phone; it is only sent in the two cases described above.</li>
 <li><strong>Notifications</strong>: maintenance reminders.</li>
-<li><strong>Boot</strong>: re-schedule reminders after a restart.</li><li>Photos and files go through the Android picker: Dia only sees what you choose.</li>
+<li><strong>Boot</strong>: re-schedule reminders after a restart.</li><li>Photos, files and the backup folder go through the Android picker: Dia only sees what you choose.</li>
 </ul>
 <h2>This website</h2>
 <p>This website counts visits anonymously with GoatCounter: page views, country and referring site, with no cookies or identifiers, and no tracking from page to page. The Dia app itself measures nothing.</p>

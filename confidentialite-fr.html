@@ -24,23 +24,25 @@
 </div></header>
 <main class="prose">
 <h1>Confidentialité</h1>
-<p>Mise à jour : 18 novembre 2026</p>
+<p>Mise à jour : 1er décembre 2026</p>
 <h2>En bref</h2>
 <p><strong>Dia ne collecte aucune donnée personnelle.</strong> Pas de compte, pas de serveur Dia, pas de publicité, pas de pisteur ni de statistiques d'usage.</p>
 <h2>Données saisies</h2>
-<p>Véhicules, entretiens, pleins, journal, photos et trajets sont enregistrés uniquement sur ton téléphone. Ils n'en sortent que si tu les exportes toi-même (JSON ou CSV). Désinstaller l'app les efface.</p>
+<p>Véhicules, entretiens, pleins, journal, photos et trajets sont enregistrés uniquement sur ton téléphone. Ils n'en sortent que si tu les exportes toi-même (fichier ZIP ou CSV), ou si tu actives la sauvegarde automatique : une copie est alors écrite dans le dossier du téléphone que tu as choisi, rien n'est envoyé sur Internet. Désinstaller l'app efface les données de l'app, pas les sauvegardes.</p>
 <h2>Connexions à Internet</h2>
 <p>Seulement quand la fonction sert :</p>
 <ul>
 <li><strong>Fond de carte</strong> : OpenFreeMap.</li>
-<li><strong>Préparer un trajet</strong> : recherche de lieux (Photon), itinéraire (OSRM), stations (Overpass / OpenStreetMap). Seuls le départ, l'arrivée et le tracé sont envoyés, sans identifiant.</li>
+<li><strong>Préparer un trajet</strong> : recherche de lieux (Photon), itinéraire (OSRM), stations (Overpass / OpenStreetMap). Seuls le départ, l'arrivée et le tracé sont envoyés, sans identifiant. Si tu pars de « Ma position », elle est envoyée à Photon pour afficher le nom du lieu.</li>
+<li><strong>Carte hors ligne</strong> : pour proposer ta région et ton pays, ta position arrondie à environ 1 km est envoyée à Photon ; les cartes sont ensuite téléchargées depuis OpenFreeMap et gardées sur le téléphone.</li>
+<li><strong>Mise à jour et heure</strong> : l'app lit un petit fichier sur le site de Dia (hébergé par GitHub) pour savoir si une nouvelle version existe et vérifier que l'heure du téléphone est juste. Rien n'est envoyé ; comme pour toute page web, GitHub voit l'adresse IP.</li>
 <li><strong>Soutenir Dia</strong> : le lien de don s'ouvre dans ton navigateur, sur le site de paiement Papi.</li>
 </ul>
 <h2>Autorisations Android</h2>
 <ul>
-<li><strong>Localisation</strong> : compteur GPS et trajet, uniquement quand tu les lances ; la position n'est pas envoyée.</li>
+<li><strong>Localisation</strong> : compteur GPS, trajet et carte hors ligne, uniquement quand tu les lances. La position du compteur et des trajets enregistrés reste sur le téléphone ; elle n'est envoyée que dans les deux cas décrits plus haut.</li>
 <li><strong>Notifications</strong> : rappels d'entretien.</li>
-<li><strong>Démarrage du téléphone</strong> : reprogrammer les rappels après un redémarrage.</li><li>Les photos et fichiers passent par le sélecteur d'Android : Dia ne voit que ce que tu choisis.</li>
+<li><strong>Démarrage du téléphone</strong> : reprogrammer les rappels après un redémarrage.</li><li>Les photos, fichiers et le dossier de sauvegarde passent par le sélecteur d'Android : Dia ne voit que ce que tu choisis.</li>
 </ul>
 <h2>Le site</h2>
 <p>Ce site compte les visites de façon anonyme avec GoatCounter : pages vues, pays et site de provenance, sans cookie ni identifiant, sans suivre personne d'une page à l'autre. L'app Dia, elle, ne mesure rien.</p>
