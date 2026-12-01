@@ -1,16 +1,22 @@
 {
-  "version": "0.1.11",
+  "version": "0.1.12",
   "size": "19 Mo",
   "url": "https://github.com/jhasina/dia-site/releases/latest/download/Dia.apk",
   "notes": {
     "fr": [
-      "Carte hors ligne : la progression du téléchargement avance en direct, et le bouton Arrêter réagit tout de suite."
+      "Sauvegarde automatique dans un dossier du téléphone, au format ZIP avec les photos.",
+      "Trajets : profil d'altitude et de vitesse, détail de chaque trajet.",
+      "Dépenses : filtres par catégorie et par mois ; alerte si l'heure du téléphone est fausse."
     ],
     "en": [
-      "Offline map: download progress updates live, and the Stop button responds right away."
+      "Automatic backup to a phone folder, as a ZIP with photos.",
+      "Trips: elevation and speed profile, details for each trip.",
+      "Expenses: filters by category and month; warning when the phone clock is wrong."
     ],
     "mg": [
-      "Sarintany tsy mila internet: mandroso mivantana ny fampidinana, ary mamaly avy hatrany ny bokotra Ajanony."
+      "Fitehirizana mandeha ho azy ao anaty lahatahiry ao amin'ny finday, ZIP miaraka amin'ny sary.",
+      "Dia: haavony sy hafainganam-pandeha, antsipirian'ny dia tsirairay.",
+      "Fandaniana: sivana araka ny sokajy sy ny volana; fampitandremana raha diso ny oran'ny finday."
     ]
   }
 }
