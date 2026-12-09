@@ -222,3 +222,7 @@ nav .lng a[aria-current]{background:var(--acc);color:var(--on-acc)}
 .float .big{color:var(--tx)}
 .pills svg{color:var(--tx)}
 summary::after{color:var(--tx)}
+.store{display:inline-flex;align-items:center;gap:6px;margin-top:14px;font-size:15px;color:inherit;opacity:.75;text-decoration:underline;text-underline-offset:3px}
+.store:hover{opacity:1}
+.store svg{width:15px;height:15px}
+.final .store{display:flex;justify-content:center}
