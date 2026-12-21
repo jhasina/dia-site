@@ -230,4 +230,4 @@ summary::after{color:var(--tx)}
 @media (max-width:400px){.logo span{display:none}header .wrap{gap:8px}}
 @media (max-width:360px){header .wrap{gap:6px;padding:0 8px 0 10px}.lng a{padding:0 6px}.key{padding:0 10px;margin-left:4px}.key span{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}.theme{width:36px}}
 @media (max-width:400px){.tag{display:flex;flex-direction:column;align-items:stretch;text-align:center;gap:6px;padding:6px 6px 8px;border-radius:16px}.tag b{margin-right:0}}
-@media (max-width:640px){.cta{flex-direction:column;align-items:stretch}.cta .btn,.don .btn{justify-content:center}.don .btn{justify-self:stretch;white-space:nowrap}.store{display:flex;justify-content:center}.hero h1{font-size:clamp(32px,9vw,40px)}}
+@media (max-width:640px){.cta{flex-direction:column;align-items:stretch}.cta .btn,.don .btn{justify-content:center}.don .btn{justify-self:stretch;white-space:nowrap}.store{display:flex;justify-content:center}.hero h1{font-size:clamp(32px,9vw,40px)}footer .wrap{flex-direction:column;align-items:center;text-align:center}}
