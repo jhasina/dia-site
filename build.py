@@ -3,6 +3,9 @@
 # Chaque texte français doit avoir sa traduction ci-dessous, sinon le script s'arrête.
 
 T = [  # (français, malagasy, anglais)
+("Papiers et dépenses", "Taratasy sy fandaniana", "Documents and expenses"),
+("Assurance, carte grise, permis : rappel avant l'expiration. Dépenses répétées ajoutées toutes seules.", "Fiantohana, carte grise, fahazoan-dalana: fampahatsiahivana alohan'ny fahataperana. Fandaniana miverina ampidirina ho azy.", "Insurance, registration, licence: reminder before expiry. Recurring expenses added automatically."),
+("Papiers du véhicule", "Taratasin'ny fiara", "Vehicle documents"),
     ('<html lang="fr"', '<html lang="mg"', '<html lang="en"'),
     ("<title>Dia — carnet d'entretien de tes véhicules</title>", "<title>Dia — diarin'ny fikojakojana ny fiaranao</title>", "<title>Dia — the maintenance log for your vehicles</title>"),
     ("Dia suit l'entretien, le carburant et les trajets de tous tes véhicules. Gratuit, hors ligne, sans compte et sans publicité. Pensé pour Madagascar.",
