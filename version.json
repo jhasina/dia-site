@@ -1,22 +1,22 @@
 {
-  "version": "0.1.12",
+  "version": "0.1.13",
   "size": "19 Mo",
   "url": "https://github.com/jhasina/dia-site/releases/latest/download/Dia.apk",
   "notes": {
     "fr": [
-      "Sauvegarde automatique dans un dossier du téléphone, au format ZIP avec les photos.",
-      "Trajets : profil d'altitude et de vitesse, détail de chaque trajet.",
-      "Dépenses : filtres par catégorie et par mois ; alerte si l'heure du téléphone est fausse."
+      "Papiers du véhicule (assurance, carte grise…) : rappels avant l'expiration, coût ajouté aux dépenses.",
+      "Dépenses répétées ajoutées toutes seules ; alerte quand la consommation augmente.",
+      "Plein complet en une case, moyenne sur 3 mois, 6 mois ou 1 an ; listes et photos plus simples."
     ],
     "en": [
-      "Automatic backup to a phone folder, as a ZIP with photos.",
-      "Trips: elevation and speed profile, details for each trip.",
-      "Expenses: filters by category and month; warning when the phone clock is wrong."
+      "Vehicle documents (insurance, registration…): reminders before expiry, cost added to expenses.",
+      "Recurring expenses added automatically; alert when fuel consumption rises.",
+      "Full tank in one tick, average over 3 months, 6 months or 1 year; simpler lists and photos."
     ],
     "mg": [
-      "Fitehirizana mandeha ho azy ao anaty lahatahiry ao amin'ny finday, ZIP miaraka amin'ny sary.",
-      "Dia: haavony sy hafainganam-pandeha, antsipirian'ny dia tsirairay.",
-      "Fandaniana: sivana araka ny sokajy sy ny volana; fampitandremana raha diso ny oran'ny finday."
+      "Taratasin'ny fiara (fiantohana, carte grise…): fampahatsiahivana alohan'ny fahataperana, sarany ampidirina amin'ny fandaniana.",
+      "Fandaniana miverina ampidirina ho azy; fampitandremana rehefa mitombo ny fandaniana solika.",
+      "Fameno feno amin'ny kitiho iray, salanisa 3 volana, 6 volana na 1 taona; lisitra sy sary mora kokoa."
     ]
   }
 }
